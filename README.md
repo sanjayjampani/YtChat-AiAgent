@@ -1,5 +1,7 @@
 # YtChat – YouTube Video AI AGENT
 
+**Live:** https://ytchat-sanjayjampani.vercel.app
+
 YtChat lets you chat with an AI about any YouTube video. It uses two Gemini AIs: one for analyzing video transcripts, and one for summarizing answers for users. The backend uses PostgreSQL for data storage and BrightData for transcript scraping. The frontend is built with React and Vite.
 
 ---
