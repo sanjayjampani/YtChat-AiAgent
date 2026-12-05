@@ -14,19 +14,19 @@ import { triggerYoutubeVideoScrape } from './brightdata.js';
 
 // 1️⃣  LLM setup ---------------------------------------------------------
 const extractorLLM = new ChatGoogleGenerativeAI({
-  model: 'gemini-1.5-flash',
+  model: 'gemini-3.8-flash',
   apiKey: process.env.GEMINI_API_KEY_EXTRACTOR || process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY,
   temperature: 0.0,
 });
 
 const analyzerLLM = new ChatGoogleGenerativeAI({
-  model: 'gemini-1.5-flash',
+  model: 'gemini-3.8-flash',
   apiKey: process.env.GEMINI_API_KEY_ANALYZER || process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY,
   temperature: 0.2,
 });
 
 const summarizerLLM = new ChatGoogleGenerativeAI({
-  model: 'gemini-1.5-flash',
+  model: 'gemini-3.8-flash',
   apiKey: process.env.GEMINI_API_KEY_SUMMARIZER || process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY,
   temperature: 0.3,
 });
